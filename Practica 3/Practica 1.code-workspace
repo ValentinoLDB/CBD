@@ -1,0 +1,17 @@
+{
+	"folders": [
+		{
+			"name": "Practica 1",
+			"path": "../Practica 1"
+		},
+		{
+			"name": "Practica 2",
+			"path": "../Practica 2"
+		},
+		{
+			"name": "Practica 3",
+			"path": "."
+		}
+	],
+	"settings": {}
+}

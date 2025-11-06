@@ -1,0 +1,5 @@
+1 23 girasollus primus girasol amarilla
+2 4 rosellus maximus rosa roja
+3 6 jazminus florintius jazmin blanco
+4 18 Victoria amazónica Victoria violeta
+5 12 cacatua morticius morticia negra

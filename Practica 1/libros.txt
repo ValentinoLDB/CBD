@@ -1,0 +1,12 @@
+9781234567890 Don_Quijote
+2005 Planeta
+Novela
+9789876543210 Cien_Anos_de_Soledad
+1967 Sudamericana
+Realismo_Magico
+9780000000001 El_Hobbit
+1937 Minotauro
+Fantasia
+9781111111111 Fahrenheit_451
+1953 Ballantine
+Ciencia_Ficcion
